@@ -102,7 +102,17 @@ src/
 - Mobile slide-in sidebar drawer
 - Accent color picker (6 presets)
 - Fully responsive layouts
-- Static hosting ready (`base: './'` in Vite config)
+- Vercel-ready with SPA rewrites (`vercel.json`)
+
+## Deploying to Vercel
+
+1. Push the repo to GitHub and import it in Vercel
+2. Framework preset: **Vite** (auto-detected)
+3. Build command: `npm run build`
+4. Output directory: `dist`
+5. Redeploy after pulling the latest changes
+
+The app uses `base: '/'` and `vercel.json` rewrites so client-side routes work on refresh.
 
 ---
 
