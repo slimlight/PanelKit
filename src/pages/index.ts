@@ -1,0 +1,6 @@
+export { SettingsPage } from './Settings'
+export { UsersPage } from './Users'
+export { AnalyticsPage } from './Analytics'
+export { DashboardPage } from './DashboardPage'
+export { NotificationsPage } from './NotificationsPage'
+export { NotFoundPage } from './NotFound'
